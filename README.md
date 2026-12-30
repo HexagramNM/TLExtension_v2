@@ -2,7 +2,7 @@
 
 ## 概要
 
-<img src="Doc/TLExtension_v2.png" alt="Doc/TLExtension_v2.png" width="30%">
+<img src="Doc/TLExtension_v2.png" alt="Doc/TLExtension_v2.png" width="50%">
 
 2020年にXamarin.Formsで作成したAndroid向けアプリ「TLExtension」を、機能を整理したうえで、現行の.NET MAUIを用いて作り直したアプリケーションです。
 
@@ -73,7 +73,7 @@
 
 ※ Android 16で確認しております。バージョンによってずれがある可能性があります。
 
-<img src="Doc/LinkSetting.png" alt="Doc/LinkSetting.png" width="30%">
+<img src="Doc/LinkSetting.png" alt="Doc/LinkSetting.png" width="50%">
 
 1. Android実機のTLExtensionを長押しするとメニューが表示されます。「アプリの情報」をタップして設定ページを表示します。
 
